@@ -1,0 +1,9 @@
+[data-theme='tech'] {
+  --font-heading: 'JetBrains Mono', monospace;
+  --font-body: 'Noto Sans SC', system-ui, sans-serif;
+  --color-primary: #00ffaa;
+  --color-secondary: #7c3aed;
+  --color-background: #0f172a;
+  --color-text: #e2e8f0;
+  --spacing-unit: 1.25rem;
+}

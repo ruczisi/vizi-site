@@ -1,0 +1,140 @@
+page:
+  title: "膳本源集团产地仓分布图"
+  style: "shanyuanguan"
+  aspect: "wide"
+
+# 地图配置
+map:
+  province: "广西"
+  geoJsonUrl: "https://geo.datav.aliyun.com/areas_v3/bound/450000_full.json"
+  center: [108.5, 23.5]
+  zoom: 7
+
+# 项目点数据（坐标为示例，实际需要精确坐标）
+locations:
+  - id: "beiliu"
+    name: "北流产地仓"
+    coordinate: [110.3, 22.7]
+    images:
+      - "/assets/项目点图片/北流/大门.jpg"
+      - "/assets/项目点图片/北流/分拣仓.jpg"
+      - "/assets/项目点图片/北流/分拣处1.jpg"
+      - "/assets/项目点图片/北流/分拣处2.jpg"
+      - "/assets/项目点图片/北流/分拣处3.jpg"
+      - "/assets/项目点图片/北流/检测室.jpg"
+      - "/assets/项目点图片/北流/冷库.jpg"
+    description: "北流市产地仓，覆盖北流及周边区域"
+
+  - id: "pingnan"
+    name: "平南产地仓"
+    coordinate: [110.4, 23.5]
+    images:
+      - "/assets/项目点图片/平南/1fd4017c220cac766c30ac8fcf354474.jpg"
+      - "/assets/项目点图片/平南/2ab1b3805bd5e56ebc5868db5133599d.jpg"
+      - "/assets/项目点图片/平南/58b07ec577bc3a1cc56ac957d22a75e8.jpg"
+    description: "平南县产地仓，服务平南地区农产品集散"
+
+  - id: "rongxian"
+    name: "容县产地仓"
+    coordinate: [110.5, 22.8]
+    images:
+      - "/assets/项目点图片/容县/分拣处.jpg"
+      - "/assets/项目点图片/容县/检测室.jpg"
+      - "/assets/项目点图片/容县/冷库.jpg"
+    description: "容县产地仓，辐射容县及邻近县域"
+
+  - id: "tiandong"
+    name: "田东产地仓"
+    coordinate: [107.1, 23.7]
+    images:
+      - "/assets/项目点图片/田东/21d3ebbf99173a30b6420241c2dbfc6d.jpg"
+      - "/assets/项目点图片/田东/35b0bf9d99a285a888064184bc62a0c7.jpg"
+    description: "田东县产地仓，覆盖田东及百色地区"
+
+slides:
+  - id: cover
+    layout: "center"
+    content:
+      - type: heading
+        text: "膳本源集团"
+        level: 1
+      - type: subtitle
+        text: "产地仓分布图"
+      - type: text
+        text: "覆盖广西四大核心产区，服务农业产业链"
+
+  - id: map
+    layout: "fullwidth"
+    content:
+      - type: map/guangxi
+        title: "广西产地仓分布"
+        dataKey: "locations"
+
+  - id: summary
+    layout: "cards"
+    content:
+      - type: card
+        title: "4大产地仓"
+        description: "北流、平南、容县、田东"
+        icon: "warehouse"
+      - type: card
+        title: "覆盖区域"
+        description: "广西东部及中部核心农业区"
+        icon: "map"
+      - type: card
+        title: "服务能力"
+        description: "分拣、检测、冷链仓储一体化"
+        icon: "services"
+
+  - id: beiliu-detail
+    layout: "two-column"
+    content:
+      - type: heading
+        text: "北流产地仓"
+        level: 2
+      - type: text
+        text: "北流市产地仓是膳本源集团在广西东部的重要节点，配备现代化分拣线、检测室和冷库设施。"
+      - type: image-gallery
+        images:
+          - "/assets/项目点图片/北流/大门.jpg"
+          - "/assets/项目点图片/北流/分拣仓.jpg"
+          - "/assets/项目点图片/北流/检测室.jpg"
+
+  - id: pingnan-detail
+    layout: "two-column"
+    content:
+      - type: heading
+        text: "平南产地仓"
+        level: 2
+      - type: text
+        text: "平南县产地仓服务平南地区农产品集散，设施完善，运营高效。"
+      - type: image-gallery
+        images:
+          - "/assets/项目点图片/平南/1fd4017c220cac766c30ac8fcf354474.jpg"
+          - "/assets/项目点图片/平南/2ab1b3805bd5e56ebc5868db5133599d.jpg"
+
+  - id: rongxian-detail
+    layout: "two-column"
+    content:
+      - type: heading
+        text: "容县产地仓"
+        level: 2
+      - type: text
+        text: "容县产地仓辐射容县及邻近县域，提供全方位农产品处理服务。"
+      - type: image-gallery
+        images:
+          - "/assets/项目点图片/容县/分拣处.jpg"
+          - "/assets/项目点图片/容县/冷库.jpg"
+
+  - id: tiandong-detail
+    layout: "two-column"
+    content:
+      - type: heading
+        text: "田东产地仓"
+        level: 2
+      - type: text
+        text: "田东县产地仓覆盖田东及百色地区，是西部区域的重要枢纽。"
+      - type: image-gallery
+        images:
+          - "/assets/项目点图片/田东/21d3ebbf99173a30b6420241c2dbfc6d.jpg"
+          - "/assets/项目点图片/田东/35b0bf9d99a285a888064184bc62a0c7.jpg"

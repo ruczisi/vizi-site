@@ -1,0 +1,9 @@
+[data-theme='magazine'] {
+  --font-heading: 'Georgia', serif;
+  --font-body: 'Source Han Sans SC', system-ui, sans-serif;
+  --color-primary: #111827;
+  --color-secondary: #78716c;
+  --color-background: #fafaf9;
+  --color-text: #1c1917;
+  --spacing-unit: 1.5rem;
+}

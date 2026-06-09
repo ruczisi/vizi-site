@@ -1,0 +1,10 @@
+# site.yaml
+site:
+  name: "Vizi 展示平台"
+  description: "在线可视化展示"
+
+reports:
+  # - id: company-intro
+  #   title: "公司介绍"
+  #   style: business
+  #   published: true

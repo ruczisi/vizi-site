@@ -1,0 +1,33 @@
+{
+  "name": "vizi-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx",
+    "vizi": "tsx scripts/vizi-cli.ts",
+    "deploy": "pwsh scripts/deploy.ps1",
+    "deploy:auto": "pwsh scripts/deploy-auto.ps1",
+    "deploy:ftp": "pwsh scripts/deploy-ftp.ps1",
+    "deploy:rsync": "pwsh scripts/deploy-rsync.ps1"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "commander": "^15.0.0",
+    "tsx": "^4.22.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "yaml": "^2.9.0"
+  }
+}

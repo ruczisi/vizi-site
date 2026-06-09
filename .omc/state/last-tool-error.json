@@ -1,0 +1,7 @@
+{
+  "tool_name": "PowerShell",
+  "tool_input_preview": "{\"command\":\"cd \\\"E:\\\\华为家庭存储\\\\report\\\\src-code\\\" && npm run deploy:ftp 2>&1\",\"timeout\":300000,\"description\":\"Execute FTP deployment\"}",
+  "error": "Exit code 1\n> vizi-site@1.0.0 deploy:ftp\n> pwsh scripts/deploy-ftp.ps1\n\n========================================\r\n  Vizi FTP 自动部署工具\r\n========================================\r\n\r\n[1/4] 正在构建项目...\r\n✓ 构建完成\r\n[2/4] 正在打包...\r\n✓ 打包完成: deploy.zip (81.73 MB)\r\n[3/4] 正在通过 FTP 上传...\r\n服务器: 121.5.178.115:21\r\n上传文件: deploy.zip\r\n✗ FTP 上传失败: Exception calling \"GetRequestStream\" with \"0\" argument(s): \"Unable to connect to the remote server\"",
+  "timestamp": "2026-06-09T01:23:21.869Z",
+  "retry_count": 1
+}

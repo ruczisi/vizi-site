@@ -1,0 +1,47 @@
+page:
+  title: "XX科技有限公司"
+  style: "business"
+  aspect: "wide"
+
+slides:
+  - id: cover
+    layout: "center"
+    content:
+      - type: heading
+        text: "XX科技有限公司"
+        level: 1
+      - type: text
+        text: "引领行业数字化转型"
+
+  - id: overview
+    layout: "two-column"
+    content:
+      - type: text
+        text: "公司成立于2020年，专注于为企业提供数字化解决方案。"
+      - type: image
+        src: "./assets/logo.png"
+        alt: "公司Logo"
+
+  - id: services
+    layout: "cards"
+    content:
+      - type: card
+        title: "云计算服务"
+        description: "弹性计算、容器服务、Serverless"
+      - type: card
+        title: "数据分析"
+        description: "实时分析、数据仓库、AI 预测"
+      - type: card
+        title: "安全服务"
+        description: "网络安全、数据加密、合规审计"
+
+  - id: data
+    layout: "grid"
+    content:
+      - type: heading
+        text: "业绩增长"
+        level: 2
+      - type: chart/bar
+        title: "季度营收（万元）"
+        xAxis: ["Q1", "Q2", "Q3", "Q4"]
+        data: [120, 180, 220, 310]

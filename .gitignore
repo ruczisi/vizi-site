@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Deployment
+.vercel/
+deploy.zip
+
+# Environment
+.env
+.env.local
+
+# Cache
+.cache/

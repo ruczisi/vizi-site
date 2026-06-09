@@ -1,0 +1,14 @@
+[
+  {
+    "id": "company-intro",
+    "title": "XX科技有限公司",
+    "style": "business",
+    "published": true
+  },
+  {
+    "id": "shanyuangu-cang",
+    "title": "膳本源集团产地仓分布图",
+    "style": "shanyuanguan",
+    "published": true
+  }
+]

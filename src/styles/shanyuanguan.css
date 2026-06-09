@@ -1,0 +1,52 @@
+/* 膳本源专属视觉风格 */
+[data-theme='shanyuanguan'] {
+  --font-heading: 'Noto Serif SC', 'Source Han Serif SC', Georgia, serif;
+  --font-body: 'Source Han Sans SC', system-ui, sans-serif;
+  --color-primary: #B8963E;
+  --color-secondary: #0B5E4F;
+  --color-background: #FAF7F2;
+  --color-text: #2D2D2D;
+  --spacing-unit: 1.25rem;
+
+  /* 图表配色：基于品牌色 */
+  --chart-palette-0: #B8963E;
+  --chart-palette-1: #0B5E4F;
+  --chart-palette-2: #D4B468;
+  --chart-palette-3: #1A7A6A;
+  --chart-palette-4: #8B7332;
+}
+
+/* 膳本源页面特定样式 */
+[data-theme='shanyuanguan'] .report-page {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+[data-theme='shanyuanguan'] .vizi-heading {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+}
+
+[data-theme='shanyuanguan'] h1,
+[data-theme='shanyuanguan'] h2,
+[data-theme='shanyuanguan'] h3 {
+  font-family: var(--font-heading);
+}
+
+[data-theme='shanyuanguan'] .location-card {
+  border-left-color: var(--color-primary);
+}
+
+[data-theme='shanyuanguan'] .location-card:hover {
+  box-shadow: 0 8px 24px rgba(184, 150, 62, 0.15);
+}
+
+[data-theme='shanyuanguan'] .location-count,
+[data-theme='shanyuanguan'] .style-tag {
+  background: var(--color-secondary);
+}
+
+[data-theme='shanyuanguan'] .report-card:hover {
+  border-left: 4px solid var(--color-primary);
+}
